@@ -35,6 +35,7 @@ IRC itself, the commands, the settings, history, bouncers and scripts are the sa
 ## How it looks
 
 - **Terminal:** the size of the text and the font are those of your terminal. Colors and color themes are the same as elsewhere, in as many colors as your terminal has. There is no background picture, no pictures of people and no tabs. Pictures in messages are links.
+- **The top line in the terminal** has the topic, or the name of the buffer where there is no topic. `/set topic_bar_parts` says what else is in it, such as who is typing.
 - **Splits** show several buffers at once in every version. In the terminal, `/buffer split` makes one and F6 goes to the next. Elsewhere F6 goes through the parts of the window, and Ctrl+F6, or Command+F6, from one split to the next.
 - **A window of its own** for a buffer is there on Windows, the Mac and the Linux desktop.
 - **Always on top** is there on Windows and the Mac. On Linux, the desktop does that.
@@ -77,6 +78,6 @@ IRC itself, the commands, the settings, history, bouncers and scripts are the sa
 - **Reopen the closed buffer:** Ctrl+Shift+T, or Command+Shift+T on the Mac, and `/reopen` in the terminal. On the Mac, Command+W closes the buffer, and it can close the window instead. What Ctrl+W does is a choice on Windows and the Linux desktop too. In the terminal, it deletes a word.
 - **Redo:** Ctrl+Y on Windows, Ctrl+Shift+Z on the Linux desktop, and Command+Shift+Z on the Mac.
 - **Tabs in Settings:** Ctrl+Tab on Windows and the Linux desktop. On the Mac, Control+Tab, or Command+Shift and a bracket.
-- **Last private chat:** Ctrl+Q on Windows, Ctrl+D on the Linux desktop, Command+D on the Mac, and Alt+Q in the terminal.
+- **Last private chat:** Ctrl+Q on Windows, Ctrl+D on the Linux desktop, Command+D on the Mac, and Alt+Q in the terminal. Pressed again, it goes to the one before, and after the last one back to where you were.
 - **The next buffer:** Ctrl+Tab, or Control+Tab on the Mac, and Alt+Right in the terminal.
 - **The last ten messages:** Ctrl, or Command on the Mac, and a number. In the terminal, Alt+Up and Alt+Down read message by message.
