@@ -1,0 +1,4 @@
+# LF everywhere, so that everything is the same on every system.
+* text=auto eol=lf
+*.png binary
+*.wav binary

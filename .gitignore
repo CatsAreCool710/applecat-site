@@ -1,0 +1,13 @@
+# What build.sh makes.
+site/
+site.tar
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Never committed.
+.env
+*.key
+*.pem
