@@ -66,9 +66,14 @@ IRC itself, the commands, the settings, history, bouncers and scripts are the sa
 - **Settings and history** are in `%APPDATA%\AppleCat` on Windows, in `~/Library/Application Support/AppleCat` on the Mac, and in `~/.local/share/applecat` on Linux. The desktop and the terminal version share them there, and one of them runs at a time.
 - **Passwords** are encrypted by Windows, or with a key that is in the Mac's keychain or in the keyring of your Linux desktop. On a Linux computer without a keyring, systemd protects the key. If that isn't there either, passwords are forgotten when AppleCat closes, and it says so.
 
+## History and logs
+
+- **Importing old logs** is a window in the Tools menu on Windows, the Mac and the Linux desktop. In the terminal, `/import_log` does it, and at first only says what is in the log.
+
 ## Keyboard shortcuts
 
 - **Exit:** Alt+F4 on Windows, Command+Q on the Mac, and Ctrl+Q on the Linux desktop. In the terminal, `/quit` leaves AppleCat. In the other versions, `/quit` only leaves the network.
+- **Read as text:** Ctrl+Shift+Y on Windows and the Linux desktop, and Shift+F4 on the Mac.
 - **Reopen the closed buffer:** Ctrl+Shift+T, or Command+Shift+T on the Mac, and `/reopen` in the terminal. On the Mac, Command+W closes the buffer, and it can close the window instead. What Ctrl+W does is a choice on Windows and the Linux desktop too. In the terminal, it deletes a word.
 - **Redo:** Ctrl+Y on Windows, Ctrl+Shift+Z on the Linux desktop, and Command+Shift+Z on the Mac.
 - **Tabs in Settings:** Ctrl+Tab on Windows and the Linux desktop. On the Mac, Control+Tab, or Command+Shift and a bracket.
