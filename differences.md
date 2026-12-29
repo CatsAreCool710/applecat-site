@@ -77,6 +77,6 @@ IRC itself, the commands, the settings, history, bouncers and scripts are the sa
 - **Reopen the closed buffer:** Ctrl+Shift+T, or Command+Shift+T on the Mac, and `/reopen` in the terminal. On the Mac, Command+W closes the buffer, and it can close the window instead. What Ctrl+W does is a choice on Windows and the Linux desktop too. In the terminal, it deletes a word.
 - **Redo:** Ctrl+Y on Windows, Ctrl+Shift+Z on the Linux desktop, and Command+Shift+Z on the Mac.
 - **Tabs in Settings:** Ctrl+Tab on Windows and the Linux desktop. On the Mac, Control+Tab, or Command+Shift and a bracket.
-- **Last private chat:** Ctrl+D, or Command+D on the Mac, and Alt+Q in the terminal.
+- **Last private chat:** Ctrl+Q on Windows, Ctrl+D on the Linux desktop, Command+D on the Mac, and Alt+Q in the terminal.
 - **The next buffer:** Ctrl+Tab, or Control+Tab on the Mac, and Alt+Right in the terminal.
 - **The last ten messages:** Ctrl, or Command on the Mac, and a number. In the terminal, Alt+Up and Alt+Down read message by message.
