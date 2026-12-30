@@ -10,10 +10,10 @@ IRC itself, history, bouncers and scripts are the same everywhere, and so are ne
 - **Mac:** a disk image. macOS refuses to open AppleCat the first time, as it isn't signed with a certificate from Apple. Go to Privacy & Security in System Settings and choose Open Anyway. You do that once.
 - **Linux:** packages for Arch Linux, and archives to unpack for others. The desktop version and the terminal version are installed apart, and you can have both.
 - **Checking a download:** the GitHub CLI can tell that a file was made by AppleCat's own workflow. The command for it is in Getting started for the Mac and both Linux versions, and in Updates and privacy for Windows.
-- **The help:** F1 opens the guide on Windows, the Mac and the Linux desktop. The list of commands is on Shift+F1 on the Mac, and on Ctrl+Shift+/ on Windows and the Linux desktop. In the terminal, F1 or `/guide` opens its guide, and `/help` lists the commands.
+- **The help:** F1 opens the guide on Windows, the Mac and the Linux desktop. The list of commands is on Shift+F1 on the Mac, Ctrl+Shift+/ on Windows and Ctrl+/ on the Linux desktop. In the terminal, F1 or `/guide` opens its guide, and `/help` lists the commands.
 - **The first start:** a setup window on Windows, the Mac and the Linux desktop. The terminal asks for your nick, and whether you use a screen reader.
 - **The guide on the Linux desktop** is shown in AppleCat when WebKitGTK is installed.
-- **Starting by itself:** `/start_with_windows` on Windows, and `/start_at_login` on the Mac and Linux.
+- **Starting by itself:** `/start_with_windows` on Windows, and `/start_at_login` on the Mac and the Linux desktop.
 
 ## Chatting
 
@@ -38,7 +38,7 @@ IRC itself, history, bouncers and scripts are the same everywhere, and so are ne
 - **The fallback voice** is one of Windows' own, one of the Mac's own, or that of Speech Dispatcher on Linux. It is off at first everywhere. On the Mac it only speaks while VoiceOver is off. In the terminal it also reads what comes on the screen.
 - **Speech in the background** is turned on and off with Ctrl+F5, and with Option+F5 on the Mac. In the terminal, `/set speech_background` does it.
 - **What plays sounds on Linux** is found by AppleCat itself. You can choose PipeWire, PulseAudio or ALSA instead.
-- **How many wait** is on the button in the taskbar, on the icon in the Dock on the Mac, and on Linux on the icon in the dock or panel, where the desktop can show it. The terminal doesn't show it. The settings for it are `taskbar_count` and `flash_taskbar`, and `dock_count` and `dock_bounce` on the Mac.
+- **How many wait** is on the button in the taskbar, on the icon in the Dock on the Mac, and on Linux on the icon in the dock or panel, where the desktop can show it. The terminal shows the count in its title. The settings for it are `taskbar_count` and `flash_taskbar`, and `dock_count` and `dock_bounce` on the Mac.
 - **Fenrir's notifications:** on Linux, mentions and private messages go into them too, and Fenrir+Control+N lists them. `/set fenrir_notifications` says when.
 - **Replying in a notification** works on Windows and the Mac, and on Linux where the desktop has a box for it.
 
@@ -46,9 +46,10 @@ IRC itself, history, bouncers and scripts are the same everywhere, and so are ne
 
 - **Terminal:** the size of the text and the font are those of your terminal. Colors and color themes are the same as elsewhere, in as many colors as your terminal has. There is no background picture, no pictures of people and no tabs. Pictures in messages are links.
 - **The top line in the terminal** has the topic, or the name of the buffer where there is no topic. `/set topic_bar_parts` says what else is in it, such as who is typing.
-- **Splits** show several buffers at once in every version. Windows, the Mac and the Linux desktop have up to four, and the terminal as many as fit. There, `/set terminal_layout windows` turns them on, `/buffer split` makes one and F6 goes to the next. Elsewhere F6 goes through the parts of the window, and Ctrl+F6, or Command+F6, from one split to the next.
+- **Splits** show several buffers at once in every version. Windows, the Mac and the Linux desktop have up to four, and the terminal as many as fit. In the terminal, `/buffer split` makes one and F6 goes to the next. There are no splits if you chose the plain layout with `/set terminal_layout plain`. Elsewhere F6 goes through the parts of the window, and Ctrl+F6, or Command+F6, from one split to the next.
 - **A window of its own** for a buffer is there on Windows, the Mac and the Linux desktop.
 - **Always on top** is there on Windows and the Mac. On Linux, the desktop does that.
+- **Menu bar:** only Windows lets you hide it with `/set show_menubar off`. Alt or F10 brings it back.
 - **Title bar:** on Linux it has the colors of your theme only where the desktop leaves it to programs, as GNOME does.
 - **Contrast:** AppleCat follows a contrast theme of Windows, and Increase contrast on the Mac. Every version has a high contrast of its own too.
 - **Graphics card:** the Mac always draws with it. On Windows and Linux it can be turned off. On Linux that counts from the next start.
@@ -89,10 +90,10 @@ IRC itself, history, bouncers and scripts are the same everywhere, and so are ne
 
 - **Exit:** Alt+F4 on Windows, Command+Q on the Mac, and Ctrl+Q on the Linux desktop. In the terminal, `/quit` leaves AppleCat. In the other versions, `/quit` only leaves the network.
 - **Read as text:** Ctrl+Shift+Y on Windows and the Linux desktop, and Shift+F4 on the Mac.
-- **Reopen the closed buffer:** Ctrl+Shift+T, or Command+Shift+T on the Mac, and `/reopen` in the terminal. On the Mac, Command+W closes the buffer, and it can close the window instead. What Ctrl+W does is a choice on Windows and the Linux desktop too. In the terminal, it deletes a word.
+- **Reopen the closed buffer:** Ctrl+Shift+T, or Command+Shift+T on the Mac, and `/reopen` in the terminal. On the Mac, Command+W in a buffer's own window puts it back in the main window. In the main window it closes the buffer, or the window if you chose that in Settings. What Ctrl+W does is a choice on Windows and the Linux desktop too. In the terminal, it deletes a word.
 - **Redo:** Ctrl+Y on Windows, Ctrl+Shift+Z on the Linux desktop, and Command+Shift+Z on the Mac.
 - **Tabs in Settings:** Ctrl+Tab on Windows and the Linux desktop. On the Mac, Control+Tab, or Command+Shift and a bracket.
 - **Last private chat:** Ctrl+Q on Windows, Ctrl+D on the Linux desktop, Command+D on the Mac, and Alt+Q in the terminal. Pressed again, it goes to the one before, and after the last one back to where you were.
 - **The next buffer:** Ctrl+Tab, or Control+Tab on the Mac, and Alt+Right in the terminal.
 - **The last ten messages:** Ctrl, or Command on the Mac, and a number. In the terminal, Alt+Up and Alt+Down read message by message. With Ctrl+Shift, or Option+Shift on the Mac, the number copies the message in the other format, goes to it when pressed twice, and opens its link when pressed three times.
-- **Buffers 11 to 30 on the Mac:** in the message box, Option and a letter types a sign, so their keys work outside it.
+- **Buffers 11 to 20:** Alt+Shift and a number on Windows and the Linux desktop, Command+Option and a number on the Mac. Use 1 for buffer 11 and 0 for buffer 20. For later ones, use Go to buffer or type `/21` and so on.
