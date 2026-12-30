@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-# AppleCat, an accessible IRC client for Windows
+# The website of AppleCat, an accessible IRC client
 # Copyright (C) 2026 Jeremiah Ticket
 #
 # This program is free software: you can redistribute it and/or modify it under
