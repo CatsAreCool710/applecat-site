@@ -9,6 +9,7 @@ IRC itself, history, bouncers and scripts are the same everywhere, and so are ne
 - **Windows:** an installer, or a portable copy that runs from any folder. The other versions have no portable copy, but `--data FOLDER` keeps everything in a folder of your choice.
 - **Mac:** a disk image. macOS refuses to open AppleCat the first time, as it isn't signed with a certificate from Apple. Go to Privacy & Security in System Settings and choose Open Anyway. You do that once.
 - **Linux:** packages for Arch Linux, and archives to unpack for others. The desktop version and the terminal version are installed apart, and you can have both.
+- **Checking a download:** the GitHub CLI can tell that a file was made by AppleCat's own workflow. The command for it is in Getting started for the Mac and both Linux versions, and in Updates and privacy for Windows.
 - **The help:** F1 opens the guide on Windows, the Mac and the Linux desktop. The list of commands is on Shift+F1 on the Mac, and on Ctrl+Shift+/ on Windows and the Linux desktop. In the terminal, F1 or `/guide` opens its guide, and `/help` lists the commands.
 - **The first start:** a setup window on Windows, the Mac and the Linux desktop. The terminal asks for your nick, and whether you use a screen reader.
 - **The guide on the Linux desktop** is shown in AppleCat when WebKitGTK is installed.
