@@ -31,6 +31,10 @@ from=$1 output=$2
 core=$from/core plugins=$from/plugins scripts=$from/scripts
 export MSBUILDDISABLENODEREUSE=1
 
+# These hold for all that is built here, the plugins and libraries too: only the packages that the
+# lock files name, and only from nuget.org, whatever the computer has set up.
+export RestoreLockedMode=true RestoreConfigFile="$here/nuget.config"
+
 tool=$core/tools/AppleCat.Site
 dotnet build "$tool" --configuration Release -p:UseSharedCompilation=false -verbosity:quiet -nologo
 site() { dotnet run --project "$tool" --configuration Release --no-build -- "$@"; }

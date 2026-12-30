@@ -22,6 +22,8 @@ GitHub turns the hourly look off after 60 days without any commit here, and tell
 
 [build.sh](build.sh) does the same on your own computer, from checkouts beside each other.
 
+It takes only the packages from NuGet that the lock files of all these repositories name, and only from the place in [nuget.config](nuget.config). When a project and its lock file don't fit together, it stops.
+
 ## How it reaches the server
 
 The workflow signs in to `kuupiaq.social` as `applecat-deploy`, whose key can only run [receive.sh](receive.sh). That unpacks the site into `/srv/applecat-site` and switches the `current` link to it, so nobody gets half of one. `/var/www/dev.terrible.fail/applecat` is a link to `current`.
