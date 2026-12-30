@@ -30,6 +30,12 @@ The key is the secret `SITE_DEPLOY_KEY`, and the server's own key is `SITE_KNOWN
 
 ## Setting it up
 
+In the nginx location for `/applecat/`, add this line so a missing page has the site's menu and a way back.
+
+```nginx
+error_page 404 /applecat/404.html;
+```
+
 On the server, as root, with `receive.sh` copied to `/root`:
 
 ```sh
