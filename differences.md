@@ -12,7 +12,7 @@ IRC itself, history, bouncers and scripts are the same everywhere, and so are ne
 - **The help:** F1 opens the guide on Windows, the Mac and the Linux desktop. The list of commands is on Shift+F1 on the Mac, and on Ctrl+Shift+/ on Windows and the Linux desktop. In the terminal, F1 or `/guide` opens its guide, and `/help` lists the commands.
 - **The first start:** a setup window on Windows, the Mac and the Linux desktop. The terminal asks for your nick, and whether you use a screen reader.
 - **The guide on the Linux desktop** is shown in AppleCat when WebKitGTK is installed.
-- **Starting by itself:** `/start_with_windows` on Windows, and `/start_at_login` on the Mac and Linux.
+- **Starting by itself:** `/start_with_windows` on Windows, and `/start_at_login` on the Mac and the Linux desktop.
 
 ## Chatting
 
@@ -37,7 +37,7 @@ IRC itself, history, bouncers and scripts are the same everywhere, and so are ne
 - **The fallback voice** is one of Windows' own, one of the Mac's own, or that of Speech Dispatcher on Linux. It is off at first everywhere. On the Mac it only speaks while VoiceOver is off. In the terminal it also reads what comes on the screen.
 - **Speech in the background** is turned on and off with Ctrl+F5, and with Option+F5 on the Mac. In the terminal, `/set speech_background` does it.
 - **What plays sounds on Linux** is found by AppleCat itself. You can choose PipeWire, PulseAudio or ALSA instead.
-- **How many wait** is on the button in the taskbar, on the icon in the Dock on the Mac, and on Linux on the icon in the dock or panel, where the desktop can show it. The terminal doesn't show it. The settings for it are `taskbar_count` and `flash_taskbar`, and `dock_count` and `dock_bounce` on the Mac.
+- **How many wait** is on the button in the taskbar, on the icon in the Dock on the Mac, and on Linux on the icon in the dock or panel, where the desktop can show it. The terminal shows the count in its title. The settings for it are `taskbar_count` and `flash_taskbar`, and `dock_count` and `dock_bounce` on the Mac.
 - **Fenrir's notifications:** on Linux, mentions and private messages go into them too, and Fenrir+Control+N lists them. `/set fenrir_notifications` says when.
 - **Replying in a notification** works on Windows and the Mac, and on Linux where the desktop has a box for it.
 
@@ -45,9 +45,10 @@ IRC itself, history, bouncers and scripts are the same everywhere, and so are ne
 
 - **Terminal:** the size of the text and the font are those of your terminal. Colors and color themes are the same as elsewhere, in as many colors as your terminal has. There is no background picture, no pictures of people and no tabs. Pictures in messages are links.
 - **The top line in the terminal** has the topic, or the name of the buffer where there is no topic. `/set topic_bar_parts` says what else is in it, such as who is typing.
-- **Splits** show several buffers at once in every version. Windows, the Mac and the Linux desktop have up to four, and the terminal as many as fit. There, `/set terminal_layout windows` turns them on, `/buffer split` makes one and F6 goes to the next. Elsewhere F6 goes through the parts of the window, and Ctrl+F6, or Command+F6, from one split to the next.
+- **Splits** show several buffers at once in every version. Windows, the Mac and the Linux desktop have up to four, and the terminal as many as fit. In the terminal, `/buffer split` makes one and F6 goes to the next. There are no splits if you chose the plain layout with `/set terminal_layout plain`. Elsewhere F6 goes through the parts of the window, and Ctrl+F6, or Command+F6, from one split to the next.
 - **A window of its own** for a buffer is there on Windows, the Mac and the Linux desktop.
 - **Always on top** is there on Windows and the Mac. On Linux, the desktop does that.
+- **Menu bar:** only Windows lets you hide it with `/set show_menubar off`. Alt or F10 brings it back.
 - **Title bar:** on Linux it has the colors of your theme only where the desktop leaves it to programs, as GNOME does.
 - **Contrast:** AppleCat follows a contrast theme of Windows, and Increase contrast on the Mac. Every version has a high contrast of its own too.
 - **Graphics card:** the Mac always draws with it. On Windows and Linux it can be turned off. On Linux that counts from the next start.
