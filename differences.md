@@ -9,7 +9,7 @@ IRC itself, history, bouncers and scripts are the same everywhere, and so are ne
 - **Windows:** an installer, or a portable copy that runs from any folder. The other versions have no portable copy, but `--data FOLDER` keeps everything in a folder of your choice.
 - **Mac:** a disk image. macOS refuses to open AppleCat the first time, as it isn't signed with a certificate from Apple. Go to Privacy & Security in System Settings and choose Open Anyway. You do that once.
 - **Linux:** packages for Arch Linux, and archives to unpack for others. The desktop version and the terminal version are installed apart, and you can have both.
-- **The help:** F1 opens the guide on Windows, the Mac and the Linux desktop. The list of commands is on Shift+F1 on the Mac, and on Ctrl+Shift+/ on Windows and the Linux desktop. In the terminal, F1 or `/guide` opens its guide, and `/help` lists the commands.
+- **The help:** F1 opens the guide on Windows, the Mac and the Linux desktop. The list of commands is on Shift+F1 on the Mac, Ctrl+Shift+/ on Windows and Ctrl+/ on the Linux desktop. In the terminal, F1 or `/guide` opens its guide, and `/help` lists the commands.
 - **The first start:** a setup window on Windows, the Mac and the Linux desktop. The terminal asks for your nick, and whether you use a screen reader.
 - **The guide on the Linux desktop** is shown in AppleCat when WebKitGTK is installed.
 - **Starting by itself:** `/start_with_windows` on Windows, and `/start_at_login` on the Mac and the Linux desktop.
@@ -89,10 +89,10 @@ IRC itself, history, bouncers and scripts are the same everywhere, and so are ne
 
 - **Exit:** Alt+F4 on Windows, Command+Q on the Mac, and Ctrl+Q on the Linux desktop. In the terminal, `/quit` leaves AppleCat. In the other versions, `/quit` only leaves the network.
 - **Read as text:** Ctrl+Shift+Y on Windows and the Linux desktop, and Shift+F4 on the Mac.
-- **Reopen the closed buffer:** Ctrl+Shift+T, or Command+Shift+T on the Mac, and `/reopen` in the terminal. On the Mac, Command+W closes the buffer, and it can close the window instead. What Ctrl+W does is a choice on Windows and the Linux desktop too. In the terminal, it deletes a word.
+- **Reopen the closed buffer:** Ctrl+Shift+T, or Command+Shift+T on the Mac, and `/reopen` in the terminal. On the Mac, Command+W in a buffer's own window puts it back in the main window. In the main window it closes the buffer, or the window if you chose that in Settings. What Ctrl+W does is a choice on Windows and the Linux desktop too. In the terminal, it deletes a word.
 - **Redo:** Ctrl+Y on Windows, Ctrl+Shift+Z on the Linux desktop, and Command+Shift+Z on the Mac.
 - **Tabs in Settings:** Ctrl+Tab on Windows and the Linux desktop. On the Mac, Control+Tab, or Command+Shift and a bracket.
 - **Last private chat:** Ctrl+Q on Windows, Ctrl+D on the Linux desktop, Command+D on the Mac, and Alt+Q in the terminal. Pressed again, it goes to the one before, and after the last one back to where you were.
 - **The next buffer:** Ctrl+Tab, or Control+Tab on the Mac, and Alt+Right in the terminal.
 - **The last ten messages:** Ctrl, or Command on the Mac, and a number. In the terminal, Alt+Up and Alt+Down read message by message. With Ctrl+Shift, or Option+Shift on the Mac, the number copies the message in the other format, goes to it when pressed twice, and opens its link when pressed three times.
-- **Buffers 11 to 30 on the Mac:** in the message box, Option and a letter types a sign, so their keys work outside it.
+- **Buffers 11 to 20:** Alt+Shift and a number on Windows and the Linux desktop, Command+Option and a number on the Mac. Use 1 for buffer 11 and 0 for buffer 20. For later ones, use Go to buffer or type `/21` and so on.
