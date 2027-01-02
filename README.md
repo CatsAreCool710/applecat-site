@@ -4,7 +4,7 @@
 
 ## What it is made of
 
-- **The guides** of each version are in its own repository, and its own help shows them too: `docs/guide` in [applecat.windows](https://github.com/CatsAreCool710/applecat.windows), [applecat.mac](https://github.com/CatsAreCool710/applecat.mac) and [applecat.linux](https://github.com/CatsAreCool710/applecat.linux), and `docs/terminal` in applecat.linux.
+- **The guides** of each version are in its own repository, and its own help shows them too: `docs/guide` in [applecat.windows](https://github.com/CatsAreCool710/applecat.windows), [applecat.mac](https://github.com/CatsAreCool710/applecat.mac) and [applecat.linux](https://github.com/CatsAreCool710/applecat.linux), and `docs/terminal` in applecat.linux. That one is for the terminal of Linux and of the Mac, and the website shows each its own text.
 - **Where the versions differ** is [differences.md](differences.md), here. Its headings are the titles of guides, and each of those guides leads to its part.
 - **The commands, settings and variables** come from the program itself, for each version what it has. A setting that isn't in the core is in `settings.tsv` beside the guides.
 - **The scripts and plugins** are what is on `dev` of [applecat-scripts](https://github.com/CatsAreCool710/applecat-scripts) and [applecat-plugins](https://github.com/CatsAreCool710/applecat-plugins).

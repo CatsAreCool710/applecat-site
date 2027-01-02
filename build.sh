@@ -43,13 +43,18 @@ rm -rf "$output"
 # Until the first release of a version, main has no guides for it, and those for dev are the only
 # ones. One that has none at all gets a page without them.
 set --
-for version in windows mac linux terminal; do
+for version in windows mac linux terminal mac-terminal; do
     folder=$version/docs/guide next=$version-dev/docs/guide
-    if [ "$version" = terminal ]; then
-        folder=linux/docs/terminal next=linux-dev/docs/terminal
+    case $version in
+        terminal | mac-terminal) folder=linux/docs/terminal next=linux-dev/docs/terminal ;;
+    esac
+    # One guide is for the terminal of Linux and of the Mac. From before it had the Mac in it, there is no list of settings for that.
+    if [ "$version" = mac-terminal ]; then
+        [ -f "$from/$folder/settings-mac.tsv" ] || folder=none
+        [ -f "$from/$next/settings-mac.tsv" ] || next=none
     fi
     [ ! -d "$from/$folder" ] || set -- "$@" "$version=$from/$folder"
-    set -- "$@" "$version-dev=$from/$next"
+    [ "$next" = none ] || set -- "$@" "$version-dev=$from/$next"
 done
 site docs "$core/docs/scripting.md" "$here/differences.md" "$output" "$@"
 
@@ -59,7 +64,7 @@ site catalog plugins "$plugins/artifacts/packages" "$output/plugins"
 site catalog scripts "$scripts/artifacts/packages" "$output/scripts"
 
 site contents "$output"
-for page in index.html 404.html contents/index.html docs/index.html windows/index.html mac/index.html linux/index.html terminal/index.html plugins/index.json scripts/index.json; do
+for page in index.html 404.html contents/index.html docs/index.html windows/index.html mac/index.html linux/index.html terminal/index.html mac-terminal/index.html plugins/index.json scripts/index.json; do
     [ -s "$output/$page" ] || { echo "The site has no $page." >&2; exit 1; }
 done
 site check "$output"
