@@ -169,6 +169,8 @@ jobs:
           umask 077
           printf '%s\n' "$KEY" > "$RUNNER_TEMP/key"
           printf '%s\n' "$HOST" > "$RUNNER_TEMP/hosts"
+          # The line for known hosts begins with the server's name.
+          server=${HOST%%[ ,]*}
           ssh -i "$RUNNER_TEMP/key" -o IdentitiesOnly=yes -o "UserKnownHostsFile=$RUNNER_TEMP/hosts" \
-            -o StrictHostKeyChecking=yes applecat-deploy@kuupiaq.social < site.tar
+            -o StrictHostKeyChecking=yes "applecat-deploy@$server" < site.tar
           rm "$RUNNER_TEMP/key"

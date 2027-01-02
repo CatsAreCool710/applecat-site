@@ -26,9 +26,9 @@ It takes only the packages from NuGet that the lock files of all these repositor
 
 ## How it reaches the server
 
-The workflow signs in to `kuupiaq.social` as `applecat-deploy`, whose key can only run [receive.sh](receive.sh). That unpacks the site into `/srv/applecat-site` and switches the `current` link to it, so nobody gets half of one. `/var/www/dev.terrible.fail/applecat` is a link to `current`.
+The workflow signs in to the server as `applecat-deploy`, whose key can only run [receive.sh](receive.sh). That unpacks the site into `/srv/applecat-site` and switches the `current` link to it, so nobody gets half of one. `/var/www/dev.terrible.fail/applecat` is a link to `current`.
 
-The key is the secret `SITE_DEPLOY_KEY`, and the server's own key is `SITE_KNOWN_HOSTS`. Both belong to the environment `site`, which only `main` can use. The part of the workflow that builds, and with that runs the code of plugins, never gets them.
+The key is the secret `SITE_DEPLOY_KEY`, and the server's name and its own key are `SITE_KNOWN_HOSTS`. Both belong to the environment `site`, which only `main` can use. The part of the workflow that builds, and with that runs the code of plugins, never gets them.
 
 ## Setting it up
 
@@ -57,12 +57,13 @@ chown applecat-deploy:applecat-deploy /srv/applecat-deploy/.ssh/authorized_keys
 chmod 600 /srv/applecat-deploy/.ssh/authorized_keys
 ```
 
-Then, from a computer where the GitHub CLI is signed in, straight into the secrets, and off the server:
+Then, from a computer where the GitHub CLI is signed in, straight into the secrets, and off the server. Set `SERVER` to the server's name first:
 
 ```sh
-ssh root@kuupiaq.social cat /root/applecat-deploy-key | gh secret set SITE_DEPLOY_KEY --env site -R CatsAreCool710/applecat-site
-ssh root@kuupiaq.social 'sed "s/^/kuupiaq.social /" /etc/ssh/ssh_host_ed25519_key.pub' | gh secret set SITE_KNOWN_HOSTS --env site -R CatsAreCool710/applecat-site
-ssh root@kuupiaq.social rm /root/applecat-deploy-key
+SERVER=irc.example.org
+ssh "root@$SERVER" cat /root/applecat-deploy-key | gh secret set SITE_DEPLOY_KEY --env site -R CatsAreCool710/applecat-site
+ssh "root@$SERVER" "sed 's/^/$SERVER /' /etc/ssh/ssh_host_ed25519_key.pub" | gh secret set SITE_KNOWN_HOSTS --env site -R CatsAreCool710/applecat-site
+ssh "root@$SERVER" rm /root/applecat-deploy-key
 ```
 
 ## Going back
